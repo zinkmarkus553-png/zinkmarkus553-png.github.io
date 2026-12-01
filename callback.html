@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>TikTok login – GTA6 Clips Poster</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Login complete</h1>
+<p>Copy this full address and paste it into the login window on your computer:</p>
+<textarea id="u" readonly></textarea>
+<button id="c">Copy</button>
+<p class="muted">Nothing is stored on this page. The code only works once and expires after a few minutes.</p>
+<script>
+const t=document.getElementById('u');t.value=location.href;
+document.getElementById('c').onclick=()=>{t.select();navigator.clipboard.writeText(t.value);document.getElementById('c').textContent='Copied ✓'};
+</script>
+</body></html>

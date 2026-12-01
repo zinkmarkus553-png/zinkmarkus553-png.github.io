@@ -1,0 +1,7 @@
+body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:720px;margin:48px auto;padding:0 20px;line-height:1.6;color:#1a1a1a;background:#fafafa}
+h1{font-size:1.8rem;margin-bottom:.2rem}h2{font-size:1.15rem;margin-top:2rem}
+nav a{margin-right:16px;color:#555}a{color:#0b57d0}
+.muted{color:#666;font-size:.9rem}
+code,textarea{font-family:ui-monospace,Consolas,monospace}
+textarea{width:100%;height:120px;padding:10px;font-size:.85rem;border:1px solid #ccc;border-radius:6px}
+button{margin-top:10px;padding:10px 18px;font-size:1rem;border:0;border-radius:6px;background:#111;color:#fff;cursor:pointer}
